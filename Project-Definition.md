@@ -1,7 +1,7 @@
 ## Objectives
 1. Check the homework, quizzes, and some other announcements on Canvas
 2. Check the student status, class schedules, and pay the tuition on Eagle Net
-3. Contact to teachers, and get some new information from e-mail
+3. Use e-mail to contact teachers, and get new informations
 
 ## User
 We all students in here will be main users on this website.
@@ -18,13 +18,15 @@ We all students in here will be main users on this website.
 4. Pay the tuition using either credit card or bank account
 
 ### Register for Classes
-1. Schedule your future plans before you wanna study
-2. Search your classes you wanna take on Eagle Net or Catalog
-3. Register the class you wanna take before seats are gone
+1. Go to the Eagle Net
+2. Select the term you are going to take classes
+3. Search the classes and find the seat you want to take
+4. Register your class and get ready
 
 ### Coursework
-1. Attend classes to join lectures and study
-2. Do your homework and review
-3. Study Study Study!(Repeat 1&2)
+1. Access the Canvas, and enter the user name and password
+2. Check your classes from index
+2. Do your homework, take quizzes, and review
+3. Study Study Study!(Repeat 1,2&3)
 
 ### How this user experience improved?
