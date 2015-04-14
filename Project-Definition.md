@@ -4,7 +4,7 @@
 3. Use e-mail to contact teachers, and get new informations
 
 ## User
-We all students in here will be main users on this website.
+We all students and maybe faculty members in here will be main users on this website. And in the future, it will be more increased the numbers of users.
 
 
 ## User Flows
@@ -30,3 +30,4 @@ We all students in here will be main users on this website.
 3. Study Study Study!(Repeat 1,2&3)
 
 ### How this user experience improved?
+They will be able to handle how to pay the tuition, check or register classes, and do some Courseworks on online. It will become important to use EWU portal and Canvas often.
