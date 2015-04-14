@@ -9,19 +9,17 @@ We all students and maybe faculty members in here will be main users on this web
 
 ## User Flows
 
-
+### Register for Classes
+1. Go to the Eagle Net
+2. Select the term you are going to take classes
+3. Search the classes and find the seat you want to take
+4. Register your class and get ready
 
 ### Pay Tuition
 1. Go to the Eagle Net
 2. Check student records
 3. Find "Pay Tuition" and go there
 4. Pay the tuition using either credit card or bank account
-
-### Register for Classes
-1. Go to the Eagle Net
-2. Select the term you are going to take classes
-3. Search the classes and find the seat you want to take
-4. Register your class and get ready
 
 ### Coursework
 1. Access the Canvas, and enter the user name and password
